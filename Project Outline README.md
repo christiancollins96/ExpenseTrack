@@ -179,6 +179,7 @@
 
 ### B. Wireframes
 The wireframes were first sketched by hand, then created using Justinmind.
+
 **1. Home**
 
 <img width="384" height="680" alt="Home@1x (1)" src="https://github.com/user-attachments/assets/3b34a90a-2564-4f7e-8b70-2dd581838662" />
