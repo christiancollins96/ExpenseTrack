@@ -178,9 +178,7 @@
 3. The wireframes show the layout of each screen before and during development.
 
 ### B. Wireframes
-1. The wireframe images are published in the Wireframes section of the [ExpenseTrack Project Outline Wiki page](https://github.com/christiancollins96/ExpenseTrack/wiki/ExpenseTrack-Project-Outline#b-wireframes).
-2. Each screen is described below.
-
+The wireframes were first sketched by hand, then created using Justinmind.
 **1. Home**
 
 <img width="384" height="680" alt="Home@1x (1)" src="https://github.com/user-attachments/assets/3b34a90a-2564-4f7e-8b70-2dd581838662" />
@@ -189,13 +187,19 @@ Home shows the app title, a box with the budget and the amount left, and a Recen
 
 **2. Add Expense**
 
+<img width="384" height="680" alt="Add expense@1x (2)" src="https://github.com/user-attachments/assets/c0e1fbd2-b6e9-4a07-b1e1-7d5c81a54601" />
+
 Add Expense places the Amount, Category, Date and Note fields in a single column. A Save button sits near the bottom of the screen.
 
 **3. History**
 
+<img width="384" height="680" alt="History@1x (1)" src="https://github.com/user-attachments/assets/2c50c9ac-0a20-4c61-84a2-1fe49ac56353" />
+
 History lists saved expenses in boxes and groups them under day headings, with Today first and Yesterday next.
 
 **4. Budget**
+
+<img width="384" height="680" alt="Budget@1x (1)" src="https://github.com/user-attachments/assets/142e7698-87ec-4d37-81d2-0086a99490e6" />
 
 Budget has a Monthly amount field with a Save budget button at the top. Below them, the categories Food, Fare, Air and Rent each have an amount box.
 
