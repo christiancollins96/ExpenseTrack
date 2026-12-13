@@ -183,6 +183,8 @@
 
 **1. Home**
 
+<img width="384" height="680" alt="Home@1x (1)" src="https://github.com/user-attachments/assets/3b34a90a-2564-4f7e-8b70-2dd581838662" />
+
 Home shows the app title, a box with the budget and the amount left, and a Recent list of expenses. A round plus button sits at the lower right. The wireframe shows the original layout. Version 3.0 later added a budget progress bar and budget alerts to the Home screen.
 
 **2. Add Expense**
