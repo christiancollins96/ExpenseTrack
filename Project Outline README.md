@@ -217,7 +217,7 @@ Budget has a Monthly amount field with a Save budget button at the top. Below th
 |---|---|---|---|
 | 1.0 | Nov 15, 2026 | Initial outline and build with four screens, Intents and bottom navigation, and local storage | Complete |
 | 2.0 | Nov 22, 2026 | No app changes, outline carried forward | Complete |
-| 3.0 | Dec 27, 2026 | Budget progress bar and budget alerts added to the Home screen | Complete |
+| 3.0 | Nov 27, 2026 | Budget progress bar and budget alerts added to the Home screen | Complete |
 
 ---
 
